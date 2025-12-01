@@ -1,0 +1,16 @@
+h1{
+    font-size: 50px;
+}
+
+p{
+    font-size: 20px;
+    margin: 20px 0;
+}
+
+img{
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: -1;
+    width: 100vw;
+}

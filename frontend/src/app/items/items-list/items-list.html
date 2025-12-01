@@ -1,0 +1,33 @@
+<h2>Lista de Itens</h2>
+
+<table class="table">
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>Nome</th>
+            <th>Quantidade</th>
+            <th>Preço</th>
+            <th>Ações</th>
+        </tr>
+    </thead>
+
+    <tbody>
+        <tr *ngFor="let item of items; trackBy: trackById">
+            <td>{{ item.id }}</td>
+            <td>{{ item.name }}</td>
+            <td>{{ item.quantity }}</td>
+            <td>{{ item.price }}</td>
+            <td class="btn-pagination">
+                <a [routerLink]="['/items/edit', item.id]" class="btn-edit">Editar</a>
+                <button (click)="delete(item.id)" class="btn-danger">Excluir</button>
+            </td>
+        </tr>
+    </tbody>
+</table>
+
+<div class="pagination">
+    <button (click)="prevPage()" class="btn-primary">Anterior</button>
+    Página {{ page }}
+    <button (click)="nextPage()" class="btn-primary">Próxima</button>
+</div>
+

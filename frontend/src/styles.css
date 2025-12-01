@@ -1,0 +1,230 @@
+/* You can add global styles to this file, and also import other style files */
+
+/* ===== DARK THEME RESET ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body {
+    background: #212529; /* slate-900 */
+    color: #e2e8f0; /* slate-300 */
+    height: 100vh;
+    overflow: hidden;
+}
+
+/* ===== NAVBAR DARK ===== */
+.navbar {
+    background: #0e1115; /* slate-800 */
+    padding: 14px 0;
+    color: white;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 100;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.4);
+}
+
+.navbar .container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.brand {
+    font-size: 1.4rem;
+    font-weight: bold;
+    color: white;
+    text-decoration: none;
+}
+
+.nav-links a {
+    margin-left: 20px;
+    text-decoration: none;
+    color: #cbd5e1; /* slate-300 */
+    transition: 0.2s;
+}
+
+.nav-links a:hover {
+    color: white;
+}
+
+.active {
+    border-bottom: 2px solid #80ed99; /* sky-400 */
+}
+
+/* ===== LAYOUT CONTENT ===== */
+.content {
+    margin-top: 90px;
+    width: 90%;
+    max-width: 1100px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* ===== CARDS ===== */
+.card {
+    position: absolute;
+    top: 15%;
+    left: 5%;
+    color: black;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.5);
+    backdrop-filter: blur(50%);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 30px rgba(0,0,0,0.6);
+}
+
+/* ===== BUTTONS DARK ===== */
+.btn-primary {
+    background-color: #80ed99; 
+    color: white;
+    padding: 8px 14px;
+    border-radius: 14px;
+    border: none;
+    cursor: pointer;
+    text-decoration: none;
+    transition: 0.25s;
+}
+
+.btn-primary:hover {
+    background: #3fec68;
+}
+
+.btn-edit{
+    background: #574bf9;
+    color: white;
+    padding: 8px 14px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    text-decoration: none;
+    transition: 0.25s;
+}
+
+.btn-edit:hover {
+    background: #3028a0;
+}
+
+.btn-danger {
+    background: #ef4444;
+    color: white;
+    padding: 8px 14px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    transition: 0.25s;
+}
+
+.btn-danger:hover {
+    background: #c72323;
+}
+
+/* ===== TABLE DARK ===== */
+.table {
+    width: 100%;
+    background: #1e293b;
+    border-collapse: collapse;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.table th {
+    background: #334155;
+    color: #e2e8f0;
+    padding: 12px;
+}
+
+.table td {
+    padding: 12px;
+    border-bottom: 1px solid #475569;
+    text-align: center;
+    vertical-align: middle;
+}
+
+.table tr:hover {
+    background: #293548;
+}
+
+.btn-pagination{
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+
+/* ===== PAGINATION ===== */
+.pagination {
+    margin-top: 20px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    justify-content: center;
+}
+
+/* ===== FORM DARK ===== */
+form {
+    width: 600px;
+    background: #1e293b;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.45);
+}
+
+form label {
+    display: block;
+    margin-bottom: 6px;
+    color: #38bdf8; /* sky-400 */
+}
+
+form input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 18px;
+    border: 1px solid #475569;
+    background: #0f172a;
+    color: #e2e8f0;
+    border-radius: 6px;
+}
+
+input::-webkit-inner-spin-button,
+input::-webkit-outer-spin-button {
+        -webkit-appearance: none;
+        margin: 0;
+}
+
+form input:focus {
+    outline: none;
+    border-color: #3b82f6;
+}
+
+.btn-salvar{
+    text-align: center;
+}
+
+/* ===== LOADER ===== (Não está configurado em nenhum local)  */
+.loader {
+    width: 45px;
+    height: 45px;
+    border: 5px solid #334155;
+    border-top-color: #38bdf8;
+    border-radius: 50%;
+    animation: spin 0.85s linear infinite;
+    margin: 40px auto;
+}
+
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
